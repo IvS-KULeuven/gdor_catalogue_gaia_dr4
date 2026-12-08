@@ -1,0 +1,2 @@
+data/TGLC_parquets/*.parquet filter=lfs diff=lfs merge=lfs -text
+data/GDR4_EPOCH_PHOTOMETRY_gdor_catalog.parquet filter=lfs diff=lfs merge=lfs -text

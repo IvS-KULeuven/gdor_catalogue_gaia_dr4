@@ -1,0 +1,16 @@
+[project]
+name = "gdor-catalogue-gaia-dr4"
+version = "0.1.0"
+description = "Catalogue, codes and intermediate results of https://arxiv.org/abs/2612.11414"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "astropy>=8.0.3",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
+    "nifty-ls>=1.1.0",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]
